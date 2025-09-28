@@ -1,0 +1,15 @@
+# Ignorar entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+
+
+
+
+
+
+
+
+
